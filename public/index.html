@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>YouTube SEO Optimizer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>YouTube SEO Optimizer</h1>
+    <div id="connection">
+      <span id="status-text">Checking connection…</span>
+      <button id="connect-btn" class="primary">Connect YouTube</button>
+      <button id="disconnect-btn" class="secondary" hidden>Disconnect</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="empty-state">
+      <p>Connect your YouTube account to pull your channel's real videos and analytics (read-only — this tool never uploads or edits anything on your channel).</p>
+    </section>
+
+    <section id="channel-section" hidden>
+      <h2 id="channel-name"></h2>
+      <div id="video-list" class="video-list"></div>
+    </section>
+
+    <section id="detail-section" hidden>
+      <button id="back-btn" class="secondary">&larr; Back to videos</button>
+      <div id="detail-content"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
